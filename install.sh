@@ -12,7 +12,7 @@
 # =============================================================================
 set -u
 
-REPO_RAW="${TANVIR_RAW:-https://raw.githubusercontent.com/tanvircocff-commits/Tanvir-panel/main}"
+REPO_RAW="${TANVIR_RAW:-https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main}"
 APP_DIR="${TANVIR_DIR:-/opt/tanvir-panel}"
 APP_USER="tanvir"
 UNIT_DIR="${UNIT_DIR:-/etc/systemd/system}"
